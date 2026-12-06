@@ -1,0 +1,6 @@
+{
+  "name": "Spatial Brush",
+  "description": "Draw 3D paintings in augmented reality and export them as OBJ, GLB, and PLY 3D models for design software.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Spatial Brush</string>
+    <string name="studio_title">Spatial Brush</string>
+    <string name="mode_ar">AR Camera</string>
+    <string name="mode_studio">3D Studio</string>
+    <string name="brush_tube">Tube</string>
+    <string name="brush_ribbon">Ribbon</string>
+    <string name="brush_prism">Prism</string>
+    <string name="brush_beads">Beads</string>
+    <string name="material_matte">Matte</string>
+    <string name="material_metallic">Metallic</string>
+    <string name="material_glossy">Glossy</string>
+    <string name="material_emissive">Neon</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_export">Export 3D</string>
+    <string name="action_save">Save</string>
+    <string name="action_gallery">Gallery</string>
+    <string name="action_recenter">Recenter</string>
+    <string name="action_symmetry">Mirror X</string>
+    <string name="action_orbit">Orbit</string>
+    <string name="action_draw">Draw</string>
+    <string name="action_eraser">Erase</string>
+    <string name="camera_permission_title">Camera Access for AR Drawing</string>
+    <string name="camera_permission_desc">Allow camera access to paint 3D strokes directly in your physical space, or continue in 3D Studio mode.</string>
+    <string name="camera_permission_grant">Enable AR Camera</string>
+    <string name="camera_permission_studio">Use 3D Studio Only</string>
+    <string name="export_title">Export 3D Model</string>
+    <string name="export_save_file">Save to Device</string>
+    <string name="export_share_file">Share Model</string>
+    <string name="gallery_title">Saved 3D Paintings</string>
+    <string name="gallery_empty_title">Your 3D Canvas Awaits</string>
+    <string name="gallery_empty_subtitle">Sculpt strokes in AR space or 3D Studio, then save or export as GLB, OBJ, or PLY for Blender, Maya, or Spline.</string>
+    <string name="gallery_new_painting">New 3D Painting</string>
+</resources>
